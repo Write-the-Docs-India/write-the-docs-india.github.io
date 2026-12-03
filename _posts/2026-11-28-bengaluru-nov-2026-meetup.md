@@ -17,6 +17,17 @@ On **28 November**, **[Write the Docs India](https://write-the-docs-india.github
 
 Hosted at **Samagata Foundation, Bengaluru**, the [meetup](https://fossunited.org/c/bengaluru/nov-2026) showcased the many facets of documentation, from product and developer documentation to open source contributions and documentation frameworks.
 
+## Schedule
+
+| Time (IST) | Session | Speaker | Slides |
+|---|---|---|---|
+| 14:00 | Lightning talk: [Documentation Is Boring. Until Someone Can't Ship Without Them](https://fossunited.org/c/bengaluru/nov-2026/cfp/cqgl9jlma6) | Pratik Mahalle | [Slides]({{ '/assets/slides/bengaluru-nov-2026-meetup/documentation-is-boring-pratik-mahalle.pptx' | relative_url }}) |
+| 14:20 | Lightning talk: [Docs You Can Run: Live, Editable Examples in wgblas](https://fossunited.org/c/bengaluru/nov-2026/cfp/dnujpd2doj) | Manit Roy | |
+| 14:40 | Lightning talk: [My First Open Source Documentation Contribution](https://fossunited.org/c/bengaluru/nov-2026/cfp/bhcdq0vjpi) | Iswarya Vinothini | |
+| 15:00 | Talk: [Rethinking API Documentation: From Scattered Docs to Shared Workflows](https://fossunited.org/c/bengaluru/nov-2026/cfp/3qf7ini8su) | Ganesh Patil | |
+| 15:30 | Workshop: [Diátaxis: User-first approach to documentation](https://fossunited.org/c/bengaluru/nov-2026/cfp/b20a0l1suh) | Keirthana T S | [Slides]({{ '/assets/slides/bengaluru-nov-2026-meetup/diataxis-keirthana-ts.pdf' | relative_url }}) |
+{: .wtdi-ref }
+
 ## Documentation is boring... until someone can't ship without it
 
 We began with a [lightning talk](https://fossunited.org/c/bengaluru/nov-2026/cfp/cqgl9jlma6) by **Pratik Mahalle**, who opened with a simple question for the audience:
