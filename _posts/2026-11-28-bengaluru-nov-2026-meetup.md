@@ -2,6 +2,7 @@
 layout: post
 title: "Bengaluru meetup with FOSS United: November 2026"
 description: "Building momentum for documentation in India"
+image: /assets/img/blog/bengaluru-nov-2026-meetup/diataxis-workshop.jpg
 authors:
   - Sujatha Mohan
 ---
