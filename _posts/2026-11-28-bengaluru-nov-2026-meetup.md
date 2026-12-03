@@ -6,7 +6,6 @@ authors:
   - Sujatha Mohan
 ---
 
-<!-- Placeholder. Who spoke, what they covered, links to slides and photos. -->
 **If IndiaFOSS showed us the appetite for documentation conversations, the November meetup showed us that the momentum is real.**
 
 On **28 November**, **[Write the Docs India](https://write-the-docs-india.github.io/)** partnered with **[FOSS United Bengaluru](https://fossunited.org/c/bengaluru)** to bring together technical writers, developers, and open source contributors for an afternoon of talks, learning, and community building.
