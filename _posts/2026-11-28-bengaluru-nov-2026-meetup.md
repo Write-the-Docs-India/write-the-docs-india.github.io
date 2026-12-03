@@ -9,6 +9,10 @@ authors:
 
 **If IndiaFOSS showed us the appetite for documentation conversations, the November meetup showed us that the momentum is real.**
 
+We've also put together a photo album from the day so attendees can relive the experience and those who couldn't make it can get a glimpse of the meetup.
+
+<iframe src="https://embed.ente.com/?t=B8D62AVCQY#2Qdjttp7iTTdCnEDqRa5p5vQohbR124VXTaCsacCQFum" width="800" height="600" frameborder="0" allowfullscreen style="max-width: 100%;"></iframe>
+
 On **28 November**, **[Write the Docs India](https://write-the-docs-india.github.io/)** partnered with **[FOSS United Bengaluru](https://fossunited.org/c/bengaluru)** to bring together technical writers, developers, and open source contributors for an afternoon of talks, learning, and community building.
 
 Hosted at **Samagata Foundation, Bengaluru**, the meetup showcased the many facets of documentation, from product and developer documentation to open source contributions and documentation frameworks.
@@ -90,10 +94,6 @@ Meetups like these remind us that documentation is not just about content. It's 
 A huge thank you to our speakers, attendees, volunteers, and our partners at **FOSS United Bengaluru** for helping make the event a success.
 
 We're especially grateful to our speakers. Thank you for sharing your knowledge, experiences, and perspectives with the community.
-
-We've also put together a photo album from the day so attendees can relive the experience and those who couldn't make it can get a glimpse of the meetup.
-
-<iframe src="https://embed.ente.com/?t=B8D62AVCQY#2Qdjttp7iTTdCnEDqRa5p5vQohbR124VXTaCsacCQFum" width="800" height="600" frameborder="0" allowfullscreen style="max-width: 100%;"></iframe>
 
 If the energy and engagement at this event are any indication, the documentation community in India continues to grow stronger. We're excited to keep creating spaces where writers, developers, and open-source contributors can learn from one another and help shape the future of documentation.
 
