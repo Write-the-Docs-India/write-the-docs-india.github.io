@@ -15,7 +15,7 @@ Hosted at **Samagata Foundation, Bengaluru**, the meetup showcased the many face
 
 ## Documentation is boring... until someone can't ship without it
 
-We began with a lightning talk by **Pratik Mahalle**, who opened with a simple question for the audience:
+We began with a [lightning talk](https://fossunited.org/c/bengaluru/nov-2026/cfp/cqgl9jlma6) by **Pratik Mahalle**, who opened with a simple question for the audience:
 
 > Documentation is ______.
 
@@ -27,7 +27,7 @@ One idea that particularly resonated with me was how people actually consume doc
 
 ## Taking the first step into open source
 
-Next, **Iswarya Vinothini** shared a firsthand account of making a first open-source documentation contribution.
+Next, **Iswarya Vinothini** shared a [firsthand account](https://fossunited.org/c/bengaluru/nov-2026/cfp/bhcdq0vjpi) of making a first open-source documentation contribution.
 
 Instead of waiting for the perfect beginner issue, Iswarya described how she started by exploring the Kubernetes project and scanning the issue tracker for documentation-related work. Like many large open-source projects, issues were actively being picked up and resolved, sometimes faster than newcomers could claim them.
 
@@ -41,7 +41,7 @@ More importantly, the talk reminded attendees that getting started in open sourc
 
 ## Documentation you can run
 
-The third lightning talk featured Manit Roy, whose session explored a simple but powerful idea: documentation doesn't have to be limited to static pages.
+The third [lightning talk](https://fossunited.org/c/bengaluru/nov-2026/cfp/dnujpd2doj) featured **Manit Roy**, whose session explored a simple but powerful idea: documentation doesn't have to be limited to static pages.
 
 Through a series of examples, Manit showed what becomes possible when readers can interact with documentation directly. Instead of copying code snippets, setting up environments, and hoping everything works as expected, users can experiment with interactive sandboxes and runnable examples right from the documentation itself.
 
@@ -51,7 +51,7 @@ The talk highlighted how executable documentation can reduce friction, shorten t
 
 ## A user-first approach with Diátaxis
 
-Following the lightning talks, **Keirthana T S** led a hands-on workshop on the **Diátaxis framework**.
+Following the lightning talks, **Keirthana T S** led a [hands-on workshop](https://fossunited.org/c/bengaluru/nov-2026/cfp/b20a0l1suh) on the **Diátaxis framework**.
 
 What stood out most was how thoughtfully the workshop had been prepared. Participants were welcomed with printed handouts, charts, markers, sticky notes, and visual exercises that made the session feel more like an interactive classroom than a traditional conference workshop.
 
@@ -71,7 +71,7 @@ I'm certainly not forgetting the framework anytime soon.
 
 ## Rethinking API documentation
 
-We wrapped up the day with **Ganesh Patil's** talk on API documentation and the evolving API tooling landscape.
+We wrapped up the day with **Ganesh Patil's** [talk](https://fossunited.org/c/bengaluru/nov-2026/cfp/3qf7ini8su) on API documentation and the evolving API tooling landscape.
 
 Using **Bruno** as an example, Ganesh demonstrated how a local-first, Git-native approach is changing the way teams think about API development and testing. The talk explored how the traditional boundaries between API development, testing, and documentation are becoming increasingly blurred, creating opportunities for more integrated workflows.
 
