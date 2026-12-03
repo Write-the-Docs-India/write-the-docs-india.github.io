@@ -15,7 +15,7 @@ We've also put together a photo album from the day so attendees can relive the e
 
 On **28 November**, **[Write the Docs India](https://write-the-docs-india.github.io/)** partnered with **[FOSS United Bengaluru](https://fossunited.org/c/bengaluru)** to bring together technical writers, developers, and open source contributors for an afternoon of talks, learning, and community building.
 
-Hosted at **Samagata Foundation, Bengaluru**, the meetup showcased the many facets of documentation, from product and developer documentation to open source contributions and documentation frameworks.
+Hosted at **Samagata Foundation, Bengaluru**, the [meetup](https://fossunited.org/c/bengaluru/nov-2026) showcased the many facets of documentation, from product and developer documentation to open source contributions and documentation frameworks.
 
 ## Documentation is boring... until someone can't ship without it
 
@@ -81,7 +81,7 @@ Using **Bruno** as an example, Ganesh demonstrated how a local-first, Git-native
 
 For many attendees, the session offered a different perspective on documentation. Rather than being treated as a separate activity that happens after development, documentation can become part of the same workflow that developers use to build, test, and maintain APIs.
 
-The topic clearly resonated with the audience. The Q&A that followed was showed the interest in the topic. Questions ranged from tooling choices to documentation workflows. Ganesh patiently addressed each question, sharing practical insights drawn from his experience and keeping the conversation going well beyond the end of the presentation.
+The topic clearly resonated with the audience. The Q&A that followed showed the interest in the topic. Questions ranged from tooling choices to documentation workflows. Ganesh patiently addressed each question, sharing practical insights drawn from his experience and keeping the conversation going well beyond the end of the presentation.
 
 ## The conversations between sessions
 
@@ -97,4 +97,4 @@ We're especially grateful to our speakers. Thank you for sharing your knowledge,
 
 If the energy and engagement at this event are any indication, the documentation community in India continues to grow stronger. We're excited to keep creating spaces where writers, developers, and open-source contributors can learn from one another and help shape the future of documentation.
 
-Stay tuned for what's next from **[Write the Docs India](https://write-the-docs-india.github.io/)**.
+Stay tuned for what's next from **[Write the Docs India](https://write-the-docs-india.github.io/#join)**.
