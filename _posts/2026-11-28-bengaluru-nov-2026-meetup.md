@@ -26,7 +26,7 @@ In running order.
 | Session | Speaker | Slides |
 |---|---|---|
 | Lightning talk: [Documentation Is Boring. Until Someone Can't Ship Without Them](https://fossunited.org/c/bengaluru/nov-2026/cfp/cqgl9jlma6) | Pratik Mahalle | [Slides]({{ '/assets/slides/bengaluru-nov-2026-meetup/documentation-is-boring-pratik-mahalle.pptx' | relative_url }}) |
-| Lightning talk: [My First Open Source Documentation Contribution](https://fossunited.org/c/bengaluru/nov-2026/cfp/bhcdq0vjpi) | Iswarya Vinothini | |
+| Lightning talk: [My First Open Source Documentation Contribution](https://fossunited.org/c/bengaluru/nov-2026/cfp/bhcdq0vjpi) | Iswarya Vinothini | [Slides]({{ '/assets/slides/bengaluru-nov-2026-meetup/first-open-source-docs-contribution-iswarya-vinothini.pdf' | relative_url }}) |
 | Lightning talk: [Docs You Can Run: Live, Editable Examples in wgblas](https://fossunited.org/c/bengaluru/nov-2026/cfp/dnujpd2doj) | Manit Roy | |
 | Workshop: [Diátaxis: User-first approach to documentation](https://fossunited.org/c/bengaluru/nov-2026/cfp/b20a0l1suh) | Keirthana T S | [Slides]({{ '/assets/slides/bengaluru-nov-2026-meetup/diataxis-keirthana-ts.pdf' | relative_url }}) |
 | Talk: [Rethinking API Documentation: From Scattered Docs to Shared Workflows](https://fossunited.org/c/bengaluru/nov-2026/cfp/3qf7ini8su) | Ganesh Patil | |
