@@ -38,9 +38,10 @@ Pull requests also get a preview build on Read the Docs, configured in [`.readth
 
 ## Preview locally
 
-With Ruby 3.x (the Ruby that ships with macOS is 2.6, which is too old; `brew install ruby` gets a current one):
+With Ruby 3.3, the version GitHub Pages builds with. The Ruby that ships with macOS is 2.6, which is too old, and Homebrew's default `ruby` is now 4.x, which `github-pages` can't install on. `brew install ruby@3.3` gets the right one:
 
 ```sh
+export PATH="/opt/homebrew/opt/ruby@3.3/bin:$PATH"
 bundle install
 bundle exec jekyll serve
 ```
