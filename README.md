@@ -22,7 +22,7 @@ authors:
 Who spoke, what they covered, links to slides and recordings.
 ```
 
-Names under `authors` show as a byline under the title, linked to their page if they're in `organisers.yml`. It publishes at `/blog/YYYY/short-name/`. Link it from the event with `blog:` in `events.yml`. Put photos in `assets/img/blog/<event>/`.
+Names under `authors` show as a byline under the title, linked to their page if they're in `organisers.yml`. For a co-author who isn't an organiser, write `- name: Their Name` with `link: <url>` on the next line. It publishes at `/blog/YYYY/short-name/`. Link it from the event with `blog:` in `events.yml`. Put photos in `assets/img/blog/<event>/`.
 
 ## Other settings
 
