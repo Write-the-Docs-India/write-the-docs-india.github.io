@@ -5,6 +5,8 @@ description: "Building momentum for documentation in India"
 image: /assets/img/blog/bengaluru-nov-2026-meetup/diataxis-workshop.jpg
 authors:
   - Sujatha Mohan
+  - name: Keirthana T S
+    link: https://canonical.com/blog/author/keirthana
 ---
 
 **If IndiaFOSS showed us the appetite for documentation conversations, the November meetup showed us that the momentum is real.**
