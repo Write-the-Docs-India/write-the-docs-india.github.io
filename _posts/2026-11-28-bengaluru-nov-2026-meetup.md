@@ -9,7 +9,7 @@ authors:
 
 **If IndiaFOSS showed us the appetite for documentation conversations, the November meetup showed us that the momentum is real.**
 
-We've also put together a photo album from the day so attendees can relive the experience and those who couldn't make it can get a glimpse of the meetup.
+We've put together a photo album from the day so attendees can relive the experience and those who couldn't make it can get a glimpse of the meetup.
 
 <iframe src="https://embed.ente.com/?t=B8D62AVCQY#2Qdjttp7iTTdCnEDqRa5p5vQohbR124VXTaCsacCQFum" width="800" height="600" frameborder="0" allowfullscreen style="max-width: 100%;"></iframe>
 
